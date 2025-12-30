@@ -1,0 +1,12 @@
+# Requirements for safe_key_capture.py
+# No pip-installable packages required for basic operation — the script uses Python's standard library.
+# - tkinter (GUI): usually included with CPython on Windows; on some Linux
+#   distributions you may need the system package (e.g. python3-tk).
+# - datetime, os: standard library modules.
+# Recommended Python: 3.8+
+#
+# Optional packages (for extra features):
+# - cryptography  : optional; enables encrypted export of logs (recommended if exporting sensitive logs)
+# - pyinstaller   : optional; for building a Windows executable
+# - pytest        : optional dev dependency for running tests
+
